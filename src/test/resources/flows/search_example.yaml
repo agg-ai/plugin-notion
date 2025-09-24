@@ -1,0 +1,11 @@
+id: notion_search_example
+namespace: io.kestra.plugin.notion
+
+tasks:
+  - id: search_pages
+    type: io.kestra.plugin.notion.page.Search
+    apiToken: "{{ secret('NOTION_API_TOKEN') }}"
+    query: "meeting"
+    pageSize: 5
+
+
